@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THOMAS E. BELL</title>
+<meta name="description" content="THOMAS E. BELL — Modern Gospel artist. STANDING, the upcoming single, 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090C11'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='bold' fill='%23EFECE6' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top-bar">
+  <a class="wordmark" href="#/">THOMAS E. BELL</a>
+  <nav class="top-links" aria-label="Primary">
+    <a href="#/music" data-route="music">MUSIC</a>
+    <a href="#/about" data-route="about">ABOUT</a>
+    <a href="#/booking" data-route="booking">BOOKING</a>
+    <a href="#/partnerships" data-route="partnerships">PARTNERSHIPS</a>
+  </nav>
+</header>
+
+<main id="app">
+
+  <!-- HOME HERO -->
+  <section class="page page-home" id="page-home">
+    <div class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img class="hero-portrait" src="assets/thomas-e-bell-hero-camel.png" alt="Thomas E. Bell">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-lockup">
+        <h1 class="hero-name">THOMAS E. BELL</h1>
+        <p class="hero-meta"><span class="hero-index">01 / 04</span><span class="hero-meta-sep" aria-hidden="true">—</span><span>UPCOMING SINGLE 2026</span></p>
+        <p class="hero-single">STANDING</p>
+        <div class="hero-actions">
+          <a class="hero-explore" href="#/music/standing">EXPLORE STANDING <span aria-hidden="true">→</span></a>
+          <button type="button" class="snippet-trigger" id="hero-snippet">&#9654;&nbsp; PLAY SNIPPET</button>
+        </div>
+        <span class="snippet-status" id="hero-snippet-status" role="status"></span>
+      </div>
+    </div>
+    <footer class="bottom-bar">
+      <span class="bottom-left">MODERN GOSPEL</span>
+      <nav class="bottom-links" id="bottom-links" aria-label="Streaming and social"></nav>
+    </footer>
+  </section>
+
+  <!-- UNDER CONSTRUCTION (all subpages) -->
+  <section class="page page-construction" id="page-construction" hidden>
+    <div class="construction-inner">
+      <p class="construction-label" id="construction-label">MUSIC — IN PROGRESS</p>
+      <h1 class="construction-heading">UNDER<br>CONSTRUCTION.</h1>
+      <p class="construction-note" id="construction-note"></p>
+      <a class="construction-return" href="#/">← RETURN HOME</a>
+    </div>
+    <footer class="bottom-bar">
+      <span class="bottom-left">MODERN GOSPEL</span>
+      <nav class="bottom-links" id="bottom-links-sub" aria-label="Streaming and social"></nav>
+    </footer>
+  </section>
+
+</main>
+
+<audio id="preview-audio" preload="metadata"></audio>
+<script src="releases.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
